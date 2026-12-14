@@ -25,5 +25,3 @@
 - **后端与基建**：Python (`FastAPI`, `SQLAlchemy`, `Pydantic`), Java (`SpringBoot 3`, `MyBatis-Plus/Flex`), `PostgreSQL`, `MySQL`, `Redis + Caffeine`, `MinIO`, `Docker Compose`
 
 ---
-
-📫 **联系我**：可通过 GitHub Issues 或简历内预留方式联系（北京 · 一周内可到岗）
